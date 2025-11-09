@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorpresa a mi novia Elizabeth- Chaparrita❤️</title>
+    <link rel="stylesheet" href="css/styles.css">
+        
+</head>
+<body>
+    <div class="hearts" id="hearts"></div>
+
+    <div class="header">
+        <div class="search-bar">
+            <button class="back-btn" onclick="showSection('welcome')">←</button>
+            <input type="text" class="search-input" placeholder="Sorpresa a mi novia" readonly>
+            <button class="search-btn">Buscar</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="showSection('welcome')">🏠 Inicio</button>
+            <button class="nav-btn" onclick="showSection('video')">📹 Video</button>
+            <button class="nav-btn" onclick="showSection('timeline')">📅 Timeline</button>
+            <button class="nav-btn" onclick="showSection('envelope')">💌 Carta</button>
+        </div>
+
+        <!-- Welcome Section -->
+        <div id="welcome" class="section active">
+            <div class="form-section">
+                <div class="welcome-emoji">💝</div>
+                <h2 class="form-title">Bienvenida 💖</h2>
+                <form onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <label class="form-label">Escribe tu nombre</label>
+                        <input type="text" class="form-input" placeholder="Tu nombre..." required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">¿Dónde nos vimos por primera vez?</label>
+                        <input type="text" class="form-input" placeholder="Lugar..." required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">¿Qué número es nuestra fecha?</label>
+                        <input type="text" class="form-input" placeholder="Día..." required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Escribe tu color favorito</label>
+                        <input type="text" class="form-input" placeholder="Color..." required>
+                    </div>
+                    <button type="submit" class="submit-btn">Entrar</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Video Section -->
+        <div id="video" class="section">
+            <div class="video-section">
+                <div class="dedication">
+                    <h2>Este video es dedicado para ti ❤️</h2>
+                    <p>🔗 Nuestro presente feliz - 09 Noviembre 2021</p>
+                </div>
+
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/U3AugwfuuB0" 
+                            title="Axel - Amo (Official Video)"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="message-box">
+                    <p class="message-title">💌 Escríbeme algo bonito</p>
+                    <textarea id="messageText" class="message-input" placeholder="Escribe tu mensaje con amor..."></textarea>
+                    <button class="send-btn" onclick="sendWhatsApp()">💌 Enviar por WhatsApp</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Timeline Section -->
+        <div id="timeline" class="section">
+            <div class="timeline">
+                <h2 class="timeline-title">Nuestra Línea de Amor</h2>
+                
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="images/Foto1.jpeg" alt="Nuestra foto juntos 1">
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/Foto2.jpeg" alt="Nuestra foto juntos 2">
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/Foto3.jpeg" alt="Nuestra foto juntos 3">
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <p class="timeline-date">🏁 Empezamos nuestro camino - 09 Noviembre 2021</p>
+                    <p class="timeline-event">El día que todo comenzó</p>
+                </div>
+
+                <div class="timeline-item">
+                    <p class="timeline-date">🎂 Primer cumpleaños - 18 Mar 2022</p>
+                    <p class="timeline-event">cumpleaños lleno de sueños y Sonrisas</p>
+                </div>
+
+                <div class="timeline-item">
+                    <p class="timeline-date">🎊 Grandes aventuras - 2022</p>
+                    <p class="timeline-event">Como Olvidar nuestro viaje a chimbote juntos, saliendo con mentiras pero siendo felcices</p>
+                </div>
+
+                <div class="timeline-item">
+                    <p class="timeline-date">🌟 Tu primer dia Practicas -  Mar 2023</p>
+                    <p class="timeline-event">Me mandaste foto para ver que tal te quedaba el buzo y era las mas hermosa.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <p class="timeline-date">💝 Nuestro presente feliz - 09 Novimebre 2025</p>
+                    <p class="timeline-event">Se que muchas veces hemos fallado, intentado pero si las guerras predominaran no existiria el mundo, y sin ello no estarias aqui, osea que nunca te hubiera conocido.... Gracias por hacerme cambiar y mejorar cada dia.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Envelope Section -->
+        <div id="envelope" class="section">
+            <div class="envelope-section">
+                <h1 class="anniversary-title">FELIZ 4 AÑOS MI AMOR</h1>
+                
+                <div class="envelope" id="envelope" onclick="openEnvelope()">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-body">
+                        <div class="heart-seal">❤️</div>
+                    </div>
+                </div>
+
+                <button class="open-btn" onclick="openEnvelope()">Abrir</button>
+
+                <div class="photo-grid" style="margin-top: 40px;">
+                    <div class="photo-item">
+                        <img src="images/Foto4.jpeg" alt="Nuestra foto juntos 4">
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/Foto5.jpeg" alt="Nuestra foto juntos 5">
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/Foto6.jpeg" alt="Nuestra foto juntos 6">
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/Foto7.jpeg" alt="Nuestra foto juntos 7">
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/Foto9.jpeg" alt="Nuestra foto juntos 9">
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/Foto10.jpeg" alt="Nuestra foto juntos 10">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Create floating hearts
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.textContent = '💖';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDelay = Math.random() * 2 + 's';
+            heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+            document.getElementById('hearts').appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 500);
+
+        function showSection(sectionId) {
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(sectionId).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function submitForm(e) {
+            e.preventDefault();
+            alert('¡Bienvenida mi amor! 💖');
+            showSection('video');
+        }
+
+        function openEnvelope() {
+            const envelope = document.getElementById('envelope');
+            envelope.classList.toggle('open');
+            
+            if (envelope.classList.contains('open')) {
+                setTimeout(() => {
+                    alert('💌 Mi amada Elizabeth , “El amor es la poesía de los sentidos”, escribió Honoré de Balzac, y contigo he descubierto que esa poesía tiene tu voz, tu risa y tu mirada. Cada gesto tuyo me inspira, cada silencio tuyo me abraza, cada palabra tuya enciende un rincón de mi corazón.❤️');
+                }, 500);
+            }
+        }
+
+        function sendWhatsApp() {
+            const message = document.getElementById('messageText').value;
+            
+            if (message.trim() === '') {
+                alert('Por favor escribe un mensaje primero ❤️');
+                return;
+            }
+
+            // Reemplaza este número con tu número de WhatsApp (incluye código de país sin +)
+            // Ejemplo: para Perú +51 987654321 sería: 51987654321
+            const phoneNumber = '51936084251'; // CAMBIA ESTE NÚMERO
+            
+            const whatsappMessage = encodeURIComponent(message);
+            const whatsappURL = `https://wa.me/${phoneNumber}?text=${whatsappMessage}`;
+            
+            window.open(whatsappURL, '_blank');
+        }
+    </script>
+</body>
+</html>
